@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "celownik",
+  "version": "${version}",
+  "name": "Celownik",
+  "description": "Własny celownik z włącznikiem w menu pauzy.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["pl.celownik.Celownik"]
+  },
+  "mixins": ["celownik.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
